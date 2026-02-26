@@ -1,0 +1,24 @@
+{
+  "name": "티켓파파",
+  "short_name": "티켓파파",
+  "description": "티켓파파 - 할인 티켓 구매",
+  "start_url": "https://ticketpapa.lsdesign.co.kr/",
+  "scope": "https://ticketpapa.lsdesign.co.kr/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4d525b",
+  "icons": [
+    {
+      "src": "https://cdn.imweb.me/thumbnail/20251112/08399aa0eb7d3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn.imweb.me/thumbnail/20251112/44a89bc1878ab.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
